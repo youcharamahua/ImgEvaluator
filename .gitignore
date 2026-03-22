@@ -1,0 +1,7 @@
+__pycache__
+logs
+models
+
+.vscode
+.pt
+.pth

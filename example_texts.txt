@@ -1,0 +1,13 @@
+# 示例文本文件
+
+# 这是一个示例文本文件，用于 CLIP-T 评估
+# 每行包含一个文本描述
+
+a beautiful landscape with mountains and a lake
+a cat sitting on a couch
+a modern kitchen with stainless steel appliances
+an abstract painting with bold colors
+a sunset over the ocean
+a busy city street at night
+a peaceful garden in spring
+a cozy living room with fireplace
